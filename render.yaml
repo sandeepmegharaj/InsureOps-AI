@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: insureops-api
+    runtime: python
+    plan: standard
+    buildCommand: pip install -r backend/requirements.lock
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT --no-proxy-headers
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.13
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_BASE_URL
+        sync: false
+      - key: OPENAI_CHAT_MODEL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SECRET_KEY
+        sync: false

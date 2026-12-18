@@ -1,0 +1,17 @@
+node_modules/
+.DS_Store
+*.bak
+data/*.tmp.json
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+frontend/dist/
+.cache/
+demo_data/
+*.egg-info/
+
+# Local POS application data and generated catalog archive
+data/db.json
+pc_insurance_demo_datasets.zip

@@ -1,0 +1,7 @@
+{
+  "name": "Synthetic Demo Health Plan - NOT Star Health",
+  "version": "demo-1",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "synthetic": true
+}

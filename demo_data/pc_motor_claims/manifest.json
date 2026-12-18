@@ -1,0 +1,83 @@
+{
+  "dataset": "fictional_motor_claims",
+  "policy_reference": {
+    "catalog": "01_motor_auto.csv",
+    "policy_id": "MOT-002",
+    "policy_name": "DEMO Private car Comprehensive",
+    "version": "1.0"
+  },
+  "claims": [
+    {
+      "claim_id": "MCL-001",
+      "scenario": "Collision with complete evidence",
+      "policy_id": "MOT-002",
+      "documents": [
+        {
+          "type": "claim_form",
+          "path": "MCL-001/01_claim_form.md"
+        },
+        {
+          "type": "policy_schedule",
+          "path": "MCL-001/02_policy_schedule.md"
+        },
+        {
+          "type": "damage_report",
+          "path": "MCL-001/03_damage_report.md"
+        },
+        {
+          "type": "repair_estimate",
+          "path": "MCL-001/04_repair_estimate.md"
+        }
+      ],
+      "review_note": "Covered collision for human review, assuming the submitted details are verified."
+    },
+    {
+      "claim_id": "MCL-002",
+      "scenario": "Damage during racing",
+      "policy_id": "MOT-002",
+      "documents": [
+        {
+          "type": "claim_form",
+          "path": "MCL-002/01_claim_form.md"
+        },
+        {
+          "type": "policy_schedule",
+          "path": "MCL-002/02_policy_schedule.md"
+        },
+        {
+          "type": "damage_report",
+          "path": "MCL-002/03_damage_report.md"
+        },
+        {
+          "type": "repair_estimate",
+          "path": "MCL-002/04_repair_estimate.md"
+        }
+      ],
+      "review_note": "Human review should examine the racing exclusion."
+    },
+    {
+      "claim_id": "MCL-003",
+      "scenario": "Repair estimate incomplete",
+      "policy_id": "MOT-002",
+      "documents": [
+        {
+          "type": "claim_form",
+          "path": "MCL-003/01_claim_form.md"
+        },
+        {
+          "type": "policy_schedule",
+          "path": "MCL-003/02_policy_schedule.md"
+        },
+        {
+          "type": "damage_report",
+          "path": "MCL-003/03_damage_report.md"
+        },
+        {
+          "type": "repair_estimate",
+          "path": "MCL-003/04_repair_estimate.md"
+        }
+      ],
+      "review_note": "Request a complete repair estimate before an amount is assessed."
+    }
+  ]
+}
